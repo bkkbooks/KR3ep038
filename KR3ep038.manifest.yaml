@@ -1,0 +1,85 @@
+canonical_identifier: bkk:krp/KR3ep038/v1
+canonical_location: https://kanripo.org/bkk/KR3ep038/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 黃澹翁醫案
+  identifiers:
+    krp: KR3ep038
+  tags:
+    kr-categories: KR3ep
+    tls-dates: dat04210
+  source:
+    repository: tls-texts
+    path: data/tls/KR3ep038.xml
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 0, filename: KR3ep038_000.yaml, hash: 'sha256:8746096e0ac70663e865b68762fb45367e739d887ce81a517fd585b46ce3d7df'}
+  - {seq: 1, filename: KR3ep038_001.yaml, hash: 'sha256:04cfc4bf6cb5bd66cc3ede38f18fbb5aad3181cf03cf3af0da802dc972ea6838'}
+  - {seq: 2, filename: KR3ep038_002.yaml, hash: 'sha256:ef79531d2754b4c8f2dfade04adbc3a42e82272cf2c11745dfb7cb23ed866fe1'}
+  - {seq: 3, filename: KR3ep038_003.yaml, hash: 'sha256:8f5704e09ba1e300e300e187412502085c3e965f98f922295be1da53c4543312'}
+  - {seq: 4, filename: KR3ep038_004.yaml, hash: 'sha256:d198eaec071523161dfb07e1541d85cd7a2f63584d9bc3f58ece2d689e91f463'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3ep038_000.markers.yaml, hash: 'sha256:31fd509cb18c2a4071b1cdb00d5118b868c634f3268394967d895a0f2c123968'}
+  - {seq: 1, role: markers, filename: assets/KR3ep038_001.markers.yaml, hash: 'sha256:992e2649652afe37383c9470de60de5ca2a36830fd85dfc70853b14d3497b0c2'}
+  - {seq: 2, role: markers, filename: assets/KR3ep038_002.markers.yaml, hash: 'sha256:949f21104773f185b4feb2905f83b5b140391ac328f535459f2750a0a896eede'}
+  - {seq: 3, role: markers, filename: assets/KR3ep038_003.markers.yaml, hash: 'sha256:856e186d9c98ebd86df869414449594aadb23e0f92ac922c418d22aaedba1add'}
+  - {seq: 4, role: markers, filename: assets/KR3ep038_004.markers.yaml, hash: 'sha256:b2da58765de650aeebb7d97bbdbbf70cf8f504f85d588f5e5fb042d7e519f757'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3ep038_jc_000-d2.h1s1
+    span:
+    - body
+    - 0
+    - 124
+  label: 小敘
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3ep038_jc_001-d3.h1s1
+    span:
+    - body
+    - 0
+    - 3881
+  label: 卷一
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR3ep038_jc_002-d4.h1s1
+    span:
+    - body
+    - 0
+    - 3612
+  label: 卷二
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR3ep038_jc_003-d5.h1s1
+    span:
+    - body
+    - 0
+    - 2426
+  label: 卷三
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR3ep038_jc_004-d6.h1s1
+    span:
+    - body
+    - 0
+    - 2750
+  label: 卷四
+  type: section
+  level: 1
+hash: sha256:217d2f19cdb6ac5f361a91904bf29bd16ad813b4887f4dc6f386ec309b512815
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
