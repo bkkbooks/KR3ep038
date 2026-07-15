@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 小敘黃澹翁醫案二卷附方二卷為紹興裘吉生君藏書郵傳至錫屬為勘定以某才淺識薄且無副本可校僅為訂正五十餘字至文字語氣一仍其舊考黃君自述於時邪危疴調理雜症均得心應手附方亦多徵驗以之傳世足以裨益醫林發揚舊學爰書數語以志景仰民國九年一月無錫周鎮小農別署伯華謹識
-  hash: sha256:a09da76f6ab793ae94b8f362377522fe1b42fbfcbeced3b628b8aaf1d22f085f
+  text: 小敘黃淡翁醫案二卷附方二卷為紹興裘吉生君藏書郵傳至錫屬為勘定以某才淺識薄且無副本可校僅為訂正五十餘字至文字語氣一仍其舊考黃君自述於時邪危疴調理雜症均得心應手附方亦多徵驗以之傳世足以裨益醫林發揚舊學爰書數語以志景仰民國九年一月無錫周鎮小農別署伯華謹識
+  hash: sha256:15c05de227478e8d627d4548f28cdb4f218820e7cbdc88d9fd31f087dc6520b6
   markers:
   - {type: 'tls:head', offset: 0, content: '', id: KR3ep038_jc_000-d2.h1s1}
 metadata:
@@ -15,4 +15,4 @@ metadata:
   source:
     repository: tls-texts
     path: data/tls/KR3ep038.xml
-hash: sha256:e4d77e54c9a599d1b7d20d5de0578ffbbda4343e557e460cb41f98b555e59cd6
+hash: sha256:8746096e0ac70663e865b68762fb45367e739d887ce81a517fd585b46ce3d7df
